@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sohayb 👋
 
-<!--
-**sohaybiraqi/sohaybiraqi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student from Egypt, learning to build software with AI.
 
-Here are some ideas to get you started:
+## What I'm doing
+- Building free, open-source projects using AI tools
+- Sharing everything I learn along the way
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- 🌱 Working on my first project (coming soon)
+
+## Follow my journey
+- [Add your X / LinkedIn link here]
